@@ -4,8 +4,6 @@ Builder, founder, and technology leader. Dartmouth '87. Currently managing a tec
 
 Building with AI. Mastering the full stack; code, content, voice, video, etc. Creator of personal productivity tools.
 
-Pattern: I tend to show up early; registered my first domain name in 1995 when you did it by snail mail 😱, hand coded a TCP/IP library when boomers thought the internet was "the AOL", Python and Ubuntu in 2012 when enterprise shops were still buying Windows Server licenses. Started with AWS before "the cloud" was a slide in a vendor deck, early and enthusiastic AI adopter.
-
 ## Leadership
 - Range: from two person startups to CTO of a $14B health organization, and many places in between
 - Mentoring and developing individual contributors and engineering teams, in person and remote
