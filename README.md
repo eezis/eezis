@@ -2,7 +2,7 @@
 
 Builder, founder, and technology leader. Dartmouth '87. Currently managing a technology incubator with multiple product lines.
 
-Building with AI. Mastering the full stack; code, content, voice, video, etc. Creator of personal productivity tools.
+Building with AI. Mastering the full stack; code, content, voice, video, etc.
 
 ## Leadership
 - Range: from two person startups to CTO of a $14B health organization, and many places in between
