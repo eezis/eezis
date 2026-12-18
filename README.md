@@ -18,4 +18,4 @@ Building with AI. Mastering the full stack; code, content, voice, video, etc.
 Python · Elixir · Rust · JavaScript · Dart · Django · FastAPI · Phoenix · Flutter · Svelte · PostgreSQL · AWS · Anthropic SDK · Claude Code
 
 ## Other lives
-Cycling, fly fishing, fly tying, mycology, literature, history and economics. Friend to corvids. Builder of one wooden boat (so far). I bake and give away sourdough bread, bagels, and baguettes, over a thousand loaves a year since 2020.
+Cycling, fly fishing, fly tying, mycology, literature, history and economics. Friend to corvids. Builder of one wooden boat (so far).
