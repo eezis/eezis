@@ -4,39 +4,18 @@ Builder, founder, and technology leader. Dartmouth '87. Currently managing a tec
 
 Building with AI. Mastering the full stack; code, content, voice, video, etc.
 
-## Leadership
-- Range: from two person startups to CTO of a $14B health organization, and many places in between
-- Mentoring and developing individual contributors and engineering teams, in person and remote
-- Deep expertise in fintech, trading systems, real-time financial infrastructure, market data, crypto
+## Now
+- **AI and harness engineering:** I design and run multi-agent systems, and use them to ship and operate my own products
+  - Desk, an agent harness that runs builder agents in parallel toward a goal
+  - EAE-Kanban, a hybrid kanban where AI agents are first-class participants alongside people
+- **Education:** americanliterature.com (in classrooms worldwide for almost 30 years), ushistory.education, quizzem.app
+- **Also:** velogrupetto.com, optimalorg.com, piffleandbosh.com, trading systems, and a few things still in stealth
 
-## What I've built (selected)
-- Real-time credit card processing across international borders (first of its kind)
-- BidWare at FreeMarkets Online — enterprise custom TCP/IP app ~1997
-- ASTA Technology Group — middleware platform for professional developers (founded, built, sold)
-
-- **Public projects:**
-  - americanliterature.com — used in classrooms worldwide, deep global traction, 22+ years
-  - ushistory.education — nascent effort, deepens edtech presence
-  - closecalldatabase.com — cycling related
-  - optimal.org — next gen consulting surveys, idea management, surveys & support
-  - \<stealth.app.1\>
-  - \<stealth.app.2\>
-  - \<stealth.app.3\>
-
-- **Private projects:**
-  - Secrets manager
-  - Trading related; market data, trading models, etc.
-  - Open Claw agents on marketing, operations, research, etc
-
-Two patent pending technologies will surface in April/May 2026.
+## Before
+- I have held about every position there is in technology: developer, architect, product and program manager, director of software engineering, CTO, and founder of multiple software companies
 
 ## Stack
-- **Languages:** Python · Elixir · Rust · JavaScript · Dart
-- **Backend:** Django · FastAPI · Phoenix Channels · Mosquitto/MQTT · Redis · Memcached · Robyn
-- **Frontend:** Svelte · Flutter · HTMX · Tailwind · Vue · React · etc
-- **Data:** PostgreSQL · PostGIS · SQLite · Geolocation/GIS
-- **Infrastructure:** AWS (since 2012) · Supabase · Render · Firebase · Google Cloud · bare metal · Cloudflare · Cloudflare Tunnels · Tailscale · etc
-- **AI:** Anthropic SDK · Claude Code · Open Claw
+Python · Elixir · Rust · JavaScript · Dart · Django · FastAPI · Phoenix · Flutter · Svelte · PostgreSQL · AWS · Anthropic SDK · Claude Code
 
 ## Other lives
-Cycling, fly fishing, fly tying, literature, history, and economics. Managing a literature website that serves more students than most EdTech startups.
+Cycling, fly fishing, fly tying, mycology, literature, history and economics. Friend to corvids. Builder of one wooden boat (so far). I bake and give away sourdough bread, bagels, and baguettes, over a thousand loaves a year since 2020.
